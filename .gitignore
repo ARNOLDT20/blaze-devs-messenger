@@ -5,3 +5,17 @@ dist/
 build/
 *.log
 .DS_Store
+
+.env
+backend/.env
+mobile/.env
+node_modules/
+backend/node_modules/
+mobile/node_modules/
+*.apk
+
+# Local backup files
+mobile/*.backup
+mobile/*.sdk57-backup
+mobile/src/**/*.backup.js
+mobile/Expo-Go-*.apk
