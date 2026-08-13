@@ -1,6 +1,6 @@
 import { io } from 'socket.io-client';
 
-const SOCKET_URL = 'http://10.183.29.23:5000';
+const SOCKET_URL = 'https://blaze-devs-messenger-api.onrender.com';
 
 let socket = null;
 

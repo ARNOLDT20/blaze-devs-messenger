@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_URL = 'http://10.183.29.23:5000';
+const API_URL = 'https://blaze-devs-messenger-api.onrender.com';
 
 const api = axios.create({
   baseURL: API_URL,
